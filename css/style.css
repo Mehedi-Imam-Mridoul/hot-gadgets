@@ -1,0 +1,135 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: #1f1f1f;
+}
+
+h1, h2, h3, h5 {
+  font-weight: 500;
+}
+
+.nav-link {
+  color: #707070;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.see-all {
+  color: #ff9d00;
+}
+
+.see-all {
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* slider */
+#heroSlider {
+  padding-bottom: 60px;
+}
+
+.slide-text {
+  color: #707070;
+  font-weight: 300;
+  line-height: 2;
+  margin: 20px 0 30px;
+}
+
+.best-text {
+  height: 380px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.slide-img {
+  height: 480px;
+  object-fit: contain;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 16px;
+  height: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #999;
+}
+
+.carousel-indicators .active {
+  width: 45px;
+  background: linear-gradient(90deg, #ff9c35, #ffd019);
+}
+
+.buy-btn {
+  padding: 12px 25px;
+  font-weight: 500;
+  background: #000;
+}
+
+/* product cards */
+.product-card {
+  border: 0;
+  border-radius: 21px;
+  padding: 25px 15px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-img {
+  height: 260px;
+  object-fit: contain;
+}
+
+.card-text {
+  color: #707070;
+  font-weight: 300;
+}
+
+.price {
+  margin: 20px 0;
+}
+
+/* categories */
+.section-title::after {
+  content: "";
+  display: block;
+  width: 135px;
+  height: 8px;
+  margin: 8px auto 0;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #ff9c35, #ffd019);
+}
+
+.category-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  aspect-ratio: 1;
+  color: #050505;
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 0 6px 40px rgba(0, 0, 0, 0.08);
+}
+
+.category-box img {
+  width: 40%;
+}
+
+.box-left {
+  border-radius: 5px 5px 5px 40px;
+}
+
+.box-right {
+  border-radius: 5px 5px 40px 5px;
+}
+
+@media (max-width: 991px) {
+  .slide-img {
+    height: 300px;
+  }
+}
